@@ -1,9 +1,15 @@
 # vitali
 
-One-page site for a renovation contractor in Warsaw.
+One-page website for a renovation contractor in Warsaw. [Open the site](https://vadzim-dev.github.io/vitali/)
 
-https://vadzim-dev.github.io/vitali/
+## What it does
 
-It's plain HTML, CSS and JavaScript in one file. Visitors can answer a few questions in the quote form to get a ready message. The site is in Polish, Russian and English.
+- A short quote form turns the visitor's answers into a ready WhatsApp message
+- Photo gallery that also works with the arrow keys
+- Polish, Russian and English
 
-To run it, open `index.html` in a browser.
+Plain HTML, CSS and JavaScript in one file.
+
+## Run it
+
+No build step, just open `index.html` in a browser.
